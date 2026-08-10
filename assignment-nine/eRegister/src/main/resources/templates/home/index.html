@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="eRegistrar - a student registration demo webapp">
+    <meta name="author" content="Sandra Kawombe">
+    <link rel="icon" href="favicon.ico">
+    <link href="https://cdn.jsdelivr.net/npm/bootswatch@4.6.2/dist/flatly/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" th:href="@{/css/master.css}">
+    <title>Sandra's eRegistrar - a demo spring boot webapp</title>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <a style="padding-right: 2em;" class="navbar-brand" href="/eregistrar/home">Sandra's eRegistrar : : : a student registration webapp using Spring Boot</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarColor01" aria-controls="navbarColor01" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarColor01">
+        <ul class="navbar-nav mr-auto">
+            <li class="nav-item" style="border-left: white 1px solid; padding-left: 2em; padding-right: 1.5em;">
+                <a class="nav-link" href="/eregistrar/student/list">Students</a>
+            <li class="nav-item" style="border-left: white 1px solid; padding-left: 2em; padding-right: 1.5em;">
+                <a class="nav-link" href="/eregistrar/student/list">List of Students</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="/eregistrar/student/new">Register New Student</a>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<p>&nbsp;</p>
+<div class="container">
+    <h3>Welcome to the eRegistrar Student Registration system (eSRS)</h3>
+    <hr/>
+    <div style="font-size: 1em">
+        To view and manage the <a href="/eregistrar/student/list">roster of Students</a>, or to look
+        through the courses being offered this block, please use the menu items on the
+        menu-bar above.<br/><br/>
+
+        eRegistrar is a small demo web application that models the everyday work of a
+        university registrar's office. A registrar keeps three kinds of records in step
+        with one another: who the students are, what the school is teaching this term,
+        and which student is enrolled in which course. When those three drift apart,
+        somebody graduates a credit short, and nobody finds out until the term they were
+        supposed to walk.<br/><br/>
+
+        The page you are reading now is the homepage, and it is the whole application
+        for the moment. It is served by one Spring MVC controller method that maps three
+        URLs onto a single Thymeleaf template. The navigation links above are deliberately
+        left unwired; they mark out where the student roster, the course catalogue and the
+        transcript printer will go once this project grows past a single page.
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="container">
+        <hr/>
+        <span class="text-muted">Sandra Kawombe : : : CS425-SWE</span>
+        <span style="float:right;" class="text-muted">eRegistrar</span>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
